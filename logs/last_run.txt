@@ -1,1 +1,1 @@
-Local hour is 7, expected 22; skipping.
+Local hour is 10, expected 22; skipping.
